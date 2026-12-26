@@ -1,0 +1,36 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+DEVICE_PATH := device/nokia/pl2
+
+# Architecture
+TARGET_ARCH := arm64
+TARGET_ARCH_VARIANT := armv8-a
+TARGET_CPU_ABI := arm64-v8a
+TARGET_CPU_ABI2 :=
+TARGET_CPU_VARIANT := generic
+
+TARGET_2ND_ARCH := arm
+TARGET_2ND_ARCH_VARIANT := armv8-a
+TARGET_2ND_ARCH_VARIANT_CPU_VARIANT := cortex-a53
+TARGET_2ND_ARCH_ABI := armeabi-v7a
+TARGET_2ND_ARCH_ABI2 := armeabi
+
+# Bootloader & Kernel
+TARGET_BOOTLOADER_BOARD_NAME := sdm660
+TARGET_NO_BOOTLOADER := true
+BOARD_KERNEL_BASE := 0x80000000
+BOARD_KERNEL_PAGESIZE := 4096
+BOARD_MKBOOTIMG_ARGS += --header_version 1
+
+# Partitions (A/B)
+AB_OTA_UPDATER := true
+BOARD_BOOTIMAGE_PARTITION_SIZE := 67108864
+BOARD_FLASH_BLOCK_SIZE := 131072
+
+# Properties & SELinux
+TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
+BOARD_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy
