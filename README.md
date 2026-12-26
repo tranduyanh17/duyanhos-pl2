@@ -1,1 +1,16 @@
-Bản thử nghiệm Alpha 0.1 của DuyAnhOS dành cho Nokia 6.1 (PL2) — nền Snapdragon 630 & Adreno 508.
+Device Tree for Nokia 6.1 (PL2)
+The Nokia 6.1 (codenamed "plate2" , TLA "PL2") is a mid-range smartphone from Nokia. It was released in April 2018.
+
+Basic	Spec Sheet
+CPU	Octa-core 2.2 GHz Cortex-A53
+Chipset	Qualcomm SDM630 Snapdragon 660
+GPU	Adreno 508
+Memory	3/4 GB RAM
+Shipped Android Version	8.1
+Storage	32/64 GB
+Battery	Non-removable Li-Po 3000 mAh battery
+Display	1080 x 1920 pixels, 16:9 ratio (~403 ppi density)
+Camera (Back)	16 MP, f/2.0, 27mm (wide), 1.0µm, PDAF, Zeiss optics, dual-LED dual-tone flash, panorama, HDR, 2160p@30fps, 1080p@30fps
+Camera (Front)	8 MP, f/2.0, 1/4", 1.12µm, 1080p@30fps
+<img width="660" height="688" alt="68747470733a2f2f63646e322e67736d6172656e612e636f6d2f76762f706963732f6e6f6b69612f6e6f6b69612d362d323031382d312e6a7067" src="https://github.com/user-attachments/assets/ab1966a3-e9ca-4dc9-9356-ea6f216d7dec" />
+Copyright 2026 - The LineageOS Project
